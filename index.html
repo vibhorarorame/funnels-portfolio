@@ -1085,6 +1085,27 @@ filter:drop-shadow(0 0 6px rgba(198,242,78,.7));animation:cornerglow 3s ease-in-
 .hook-q em::after{background:#FF4D3D}
 .hook-emo{display:inline-block;font-style:normal;margin-left:.15em;animation:sadbob 2.6s ease-in-out infinite}
 @keyframes sadbob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(3px) rotate(-6deg)}}
+/* ===== Mobile review fixes ===== */
+@media (max-width:640px){
+/* hero pill: small and centred */
+.hero .pill{font-size:11.5px;line-height:1.4;padding:7px 14px;text-align:center;justify-content:center;max-width:320px;gap:8px}
+.hero .pill .pill-dot{flex:0 0 7px}
+/* handwritten note sits neatly under the headline */
+.nw{white-space:normal}
+.ticker{display:block;width:max-content;margin:10px auto 0;top:0;font-size:.42em;transform:rotate(-4deg)}
+/* stats: 3 small columns in one row, centred */
+.stats{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px;text-align:center;padding-top:24px;margin-top:40px}
+.stat-n{font-size:28px !important;letter-spacing:-.03em}
+.stat-n .u{font-size:.95em}
+.stat-l{font-size:11px;line-height:1.35;margin-top:6px}
+/* visitors card: keep the pop-up message clear of the visitor tags */
+.bento-rows .art-wide{height:330px}
+.c1{left:0;top:0}.c2{right:0;top:0}.c3{left:0;top:58%}.c4{right:0;top:58%}
+.hub{top:40%}
+.feed{bottom:0;height:40px}
+.toast{font-size:11.5px;padding:8px 12px 8px 8px;gap:8px}
+.toast i{width:20px;height:20px}
+}
 
 </style>
 </head>
